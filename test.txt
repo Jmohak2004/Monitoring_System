@@ -1,0 +1,23 @@
+# Repo metrics
+github_stars
+github_forks
+github_open_issues
+github_open_pull_requests
+github_contributors_total
+github_commits_last_30d
+
+# CI/CD
+github_workflow_success_rate * 100
+github_workflow_runs_total
+github_last_build_status
+
+# Infrastructure
+nodejs_heap_size_used_bytes / 1024 / 1024
+nodejs_eventloop_lag_seconds * 1000
+scrape_duration_seconds * 1000
+
+# Meta
+count({__name__=~".+"})
+up{job="github-cicd-backend"}
+
+
